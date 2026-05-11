@@ -1,44 +1,52 @@
 [
     {
-        "id": "bb11a9b1-0995-4357-8da4-be8cfe3f2ed0",
-        "title": "Samsung S26",
-        "price": 40000,
-        "quantity": 60
-    },
-    {
-        "id": "ae28ff5e-5c03-4839-be97-cd0e32e7f291",
-        "title": "Samsung S25",
-        "price": 30000,
-        "quantity": 60
-    },
-    {
         "id": "56460a91-a37d-4c40-8c5b-087d2be07082",
+        "image": "https://picsum.photos/1200/1200",
         "title": "Samsung S24",
-        "price": 20000,
-        "quantity": 20
+        "price": "20005",
+        "quantity": 20,
+        "desc": "bad"
     },
     {
         "id": "6fc85521-47c0-4c6b-b388-55e0ed059e53",
+        "image": "https://picsum.photos/1200/1200",
         "title": "Samsung S23",
         "price": 1000,
-        "quantity": 210
+        "desc": "good"
     },
     {
         "id": "c22a23ef-10d3-48f0-96ec-7e63d13b8dea",
+        "image": "https://picsum.photos/1200/1200",
         "title": "Samsung S22",
         "price": 900,
-        "quantity": 10
+        "desc": "good"
     },
     {
         "id": "a498ba62-0e55-4104-83f4-aa32e74a8015",
+        "image": "https://picsum.photos/1200/1200",
         "title": "Samsung S21",
         "price": 700,
-        "quantity": 64
+        "desc": "good"
     },
     {
         "id": "d5059d56-0d30-4686-83df-da234af34302",
+        "image": "https://picsum.photos/1200/1200",
         "title": "Samsung 20",
         "price": 200,
-        "quantity": 20
+        "desc": "good"
+    },
+    {
+        "id": "64551e8e-d098-480e-a352-431bb042aae1",
+        "image": "https://picsum.photos/1200/1200",
+        "desc": "good",
+        "title": "laptop",
+        "price": "1200"
+    },
+    {
+        "id": "28abe59c-c244-4144-8ee3-b47be44f928b",
+        "image": "https://picsum.photos/1200/1200",
+        "title": "ipad",
+        "price": "123",
+        "desc": "good"
     }
 ]

@@ -7,7 +7,7 @@ const checkAdmin = (req, res, next) => {
   }
   const bearer = authorization.split(" ")[0]
   const token = authorization.split(" ")[1]
-  if (bearer !== "Bearer || !token") {
+  if (bearer !== "Bearer" || !token) {
     return res.status(401).json({
       message: "Bearer token is required"
     })
@@ -29,3 +29,5 @@ const checkAdmin = (req, res, next) => {
     })
   }
 }
+
+module.exports = { checkAdmin }

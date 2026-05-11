@@ -13,4 +13,6 @@ app.use(express.json()) //malumot jsondan almashish
 app.use(productRouter)
 app.use(authRouter)
 
-app.listen(PORT)
+app.listen(PORT, () => {
+  console.log(PORT)
+})
